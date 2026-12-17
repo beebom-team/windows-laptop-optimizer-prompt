@@ -1,0 +1,86 @@
+name: Report your laptop
+description: Tell us how the Windows laptop optimizer prompt worked on your laptop.
+title: "[Laptop report] <brand and model>"
+labels: ["laptop report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the prompt! Please **don't** include your user name, PC name, email, serial number, product key, BitLocker recovery key, or the names of your files.
+  - type: input
+    id: prompt_version
+    attributes:
+      label: Prompt version
+      description: 'The first line of the prompt you used, for example "Prompt version: 2026-12-18".'
+      placeholder: "2026-12-18"
+  - type: input
+    id: laptop
+    attributes:
+      label: Laptop brand and model
+      placeholder: "e.g. HP 15s, Lenovo IdeaPad Slim 3, ASUS TUF A15, Dell Inspiron 3520"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Settings > System > About, for example "Windows 11 Home 25H2" or "Windows 10 Home 22H2".
+      placeholder: "Windows 11 Home 25H2"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Processor, RAM and disk
+      placeholder: "e.g. Core i3-1215U, 8 GB RAM, 512 GB SSD"
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Which AI did you use?
+      options:
+        - Claude Code / Claude desktop app
+        - Claude.ai (chat)
+        - ChatGPT Work / Codex
+        - ChatGPT (chat)
+        - Gemini / Gemini CLI
+        - Copilot / Copilot CLI
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: complaint
+    attributes:
+      label: What bothered you most before?
+      multiple: true
+      options:
+        - Slow start-up
+        - Slow apps or browser
+        - Lag in games
+        - Heat or fan noise
+        - Short battery life
+        - Full disk
+        - Pop-ups, ads and clutter
+        - General tune-up
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - Faster or better
+        - No real change (it was already fine)
+        - Something broke (and was undone)
+        - Something broke and is still broken
+        - I couldn't finish
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong (if anything)?
+      description: Which step, which change, and the exact error message. If the AI gave advice that did not make sense, tell us that too.
+  - type: textarea
+    id: report
+    attributes:
+      label: Before/after table from report.md
+      description: Paste the table from your report.md file.
+      render: markdown
