@@ -221,6 +221,13 @@ Tried it? Tell us how it went, especially your before/after table. Every report 
 
 ➡️ **[Report your laptop](https://github.com/beebom-team/windows-laptop-optimizer-prompt/issues/new?template=laptop-report.yml)** (needs a free GitHub account). Include the prompt version (the first line of the prompt), the laptop model, Windows version, RAM and disk type, which AI you used, which step had a problem (if any), and the before/after table from your `report.md`. Don't paste your user name, PC name, serial number or product key.
 
+## More prompts from Beebom
+
+Free copy-paste prompts in the same style, for your other devices:
+
+- **[Wi-Fi Router Optimizer Prompt](https://github.com/beebom-team/wifi-router-optimizer-prompt)**: measures your Wi-Fi and internet, then tunes your router's settings with your approval. Works with JioFiber, Airtel, TP-Link and any home router.
+- **[Android Phones Debloat Prompt](https://github.com/beebom-team/android-debloat-prompt)**: removes pre-installed bloatware from your Android phone over a USB cable, with an undo file for every app. No root needed.
+
 ## Credits
 
 Created by Ramjie Wassane from [Beebom](https://beebom.com).

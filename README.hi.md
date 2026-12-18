@@ -88,4 +88,11 @@ AI **पहले लैपटॉप की सेहत जाँचता ह�
 
 ➡️ **[अपना लैपटॉप रिपोर्ट करें](https://github.com/beebom-team/windows-laptop-optimizer-prompt/issues/new?template=laptop-report.yml)** (मुफ़्त GitHub अकाउंट चाहिए)। प्रॉम्प्ट वर्ज़न, लैपटॉप मॉडल, Windows वर्ज़न, RAM और `report.md` की टेबल डालें। यूज़र नेम, PC का नाम, सीरियल नंबर या प्रोडक्ट की न डालें।
 
+## Beebom के और प्रॉम्प्ट
+
+इसी तरह के मुफ़्त कॉपी-पेस्ट प्रॉम्प्ट, आपके बाकी डिवाइस के लिए:
+
+- **[Wi-Fi राउटर ऑप्टिमाइज़र प्रॉम्प्ट](https://github.com/beebom-team/wifi-router-optimizer-prompt/blob/main/README.hi.md)**: Wi-Fi और इंटरनेट नापकर, आपकी मंज़ूरी से राउटर की सेटिंग ठीक करता है। JioFiber, Airtel, TP-Link और हर घरेलू राउटर पर।
+- **[Android फ़ोन डीब्लोट प्रॉम्प्ट](https://github.com/beebom-team/android-debloat-prompt/blob/main/README.hi.md)**: USB केबल से आपके Android फ़ोन के पहले से भरे फ़ालतू ऐप हटाता है, हर ऐप की undo फ़ाइल के साथ। रूट की ज़रूरत नहीं।
+
 [Beebom](https://beebom.com) के Ramjie Wassane ने बनाया। अपने जोखिम पर इस्तेमाल करें: हर लैपटॉप अलग होता है, इसलिए मंज़ूरी देने से पहले हर आइटम पढ़ें।
